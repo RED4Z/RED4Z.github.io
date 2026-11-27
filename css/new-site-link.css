@@ -99,9 +99,6 @@
     --arrow-shift: 6px;
   }
 }
-@media (min-width: 768px) {
-  .navbar-custom > .container-fluid { padding-right: 138px; }
-}
 @media (max-width: 767px) {
   .navbar-custom .new-site-link { top: 10px; right: 64px; }
   .new-site-wordmark { font-size: 14px; }
